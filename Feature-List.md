@@ -1,13 +1,13 @@
 # Welcome to the Stonks
 
 # Watch List Full CRUD
-  [] - get/view created list
-  [] - create list
-  [] - update created list names and elements
-  [] - delete created list or elements
+  * get/view created list
+  * create list
+  * update created list names and elements
+  * delete created list or elements
 
 # Account Profile
-  [] - get/view profile page
+  * get/view profile page
 
 # Specific Stock Detail
   [] - get/view stock details
