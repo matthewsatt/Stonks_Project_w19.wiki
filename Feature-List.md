@@ -1,4 +1,4 @@
-# Welcome to the Stonks
+# Welcome to The Stonks
 
 ##  Watch List Full CRUD
   * get/view created list
