@@ -1,7 +1,7 @@
 # User Stories 
 
 ## Watchlist
-  * As a logged in user I want to be able to create a new watch list, edit my watchlist name by clicking the edit pencil, and delete my watchlist.
+  * As a logged in user I want to be able to create a new watch list, edit my watchlist name, and delete my watchlist.
   * I would like it accessible from my profile page
 
 ## Portfolio
