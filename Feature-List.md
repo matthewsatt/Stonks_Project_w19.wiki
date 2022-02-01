@@ -1,18 +1,18 @@
 # Welcome to The Stonks
 
-##  Watch List Full CRUD
+##  1. Watch List Full CRUD
   * get/view created list
   * create list
   * update created list names and elements
   * delete created list or elements
 
-##  Account Profile
+##  2. Account Profile
   * get/view profile page
 
-## Specific Stock Detail
+## 3. Specific Stock Detail
   * get/view stonk details
 
-## Portfolio FULL CRUD
+## 4. Portfolio FULL CRUD
   * get/view portfolio
   * add/buy stonks in portfolio
   * delete/sell stonks in portfolio
