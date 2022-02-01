@@ -19,9 +19,7 @@ The Stonks, a [Robinhood](https://robinhood.com/) clone, is a platform for users
 ## 4. Specific Stock Detail
   * get/view stonk details
 
-
-
-## Search
+## 5. Search
   * get specific stonk detail through keyword search
 
 
