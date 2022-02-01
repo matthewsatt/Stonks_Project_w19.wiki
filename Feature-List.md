@@ -10,18 +10,19 @@
   * get/view profile page
 
 ## Specific Stock Detail
-  * get/view stock details
+  * get/view stonk details
 
 ## Portfolio FULL CRUD
   * get/view portfolio
-  * add/buy stocks in portfolio
-  * delete/sell stocks in portfolio
+  * add/buy stonks in portfolio
+  * delete/sell stonks in portfolio
   * update name with alias/display its ticker if changed (ie: Tesla ---> TLSA or Elon ---> ELN)
 
 ## Search
-  * get specific stock detail through keyword search
+  * get specific stonk detail through keyword search
 
 
 ## Bonus:
 ### All Stocks page
-  * get/display top 100 stocks
+  * get/display Top 100 stocks
+    * Bonus: Infinite scroll loading 100 at a time
