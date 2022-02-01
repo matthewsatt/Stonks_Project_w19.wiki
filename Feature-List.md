@@ -9,21 +9,21 @@ The Stonks, a [Robinhood](https://robinhood.com/) clone, is a platform for users
 
 ## 2. Portfolio - Full CRUD
   * get/view portfolio
-  * add/buy stonks in portfolio
-  * delete/sell stonks in portfolio
-  * update name with alias/display its ticker if changed (ie: Tesla ---> TLSA or Elon ---> ELN)
+  * add/buy stocks in portfolio
+  * delete/sell stocks in portfolio
+  * update the company name with an alias name (ie: "Tesla - TSLA" ---> "ELN - TSLA")
 
 ##  3. Account Profile
   * get/view profile page
 
 ## 4. Specific Stock Detail
-  * get/view stonk details
+  * get/view stock details
 
-## 5. Search
-  * get specific stonk detail through keyword search
+## 5. Search Stocks
+  * get specific stock details by searching by company name or ticker
 
 
 ## Bonus:
-### All Stonks page
+### All Stocks page
   * get/display Top 100 stocks
     * Bonus: Infinite scroll loading 100 at a time
