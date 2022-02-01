@@ -1,4 +1,5 @@
-# Welcome to The Stonks
+# MVP - FEATURE LIST
+The Stonks, a [Robinhood](https://robinhood.com/) clone, is a platform for users to buy and sell stocks. 
 
 ##  1. Watch List Full CRUD
   * get/view created list
