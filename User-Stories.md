@@ -14,4 +14,4 @@
   * Once on the stock detail page I should be able to buy the stock, add to my watchlist or sell 
 
 ## Search
-  * As a logged in user I have access to a search bar feature where I can type in stock tickers or company names, and the search will auto-complete! 
+  * As a logged in user I have access to a search bar feature where I can type in stock tickers or company names, and the search will auto-complete.
