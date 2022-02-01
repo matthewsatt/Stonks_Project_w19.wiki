@@ -23,6 +23,6 @@
 
 
 ## Bonus:
-### All Stocks page
+### All Stonks page
   * get/display Top 100 stocks
     * Bonus: Infinite scroll loading 100 at a time
