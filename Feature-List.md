@@ -11,7 +11,7 @@ The Stonks, a [Robinhood](https://robinhood.com/) clone, is a platform for users
   * get/view portfolio
   * add/buy stocks in portfolio
   * delete/sell stocks in portfolio
-  * update the company name with an alias name (ie: "Tesla - TSLA" ---> "ELN - TSLA")
+  * update the company name with an alias name (ie: "Tesla - TSLA" ---> "Elon - TSLA")
 
 ##  3. Account Profile
   * get/view profile page
