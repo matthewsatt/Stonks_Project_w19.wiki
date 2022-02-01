@@ -1,1 +1,1 @@
-![](https://files.slack.com/files-pri/T03GU501J-F0314D55SP7/image.png)
+https://res.cloudinary.com/dzmdi0dms/image/upload/v1643757503/Images/Screen_Shot_2022-02-01_at_3.16.19_PM_wwzzlv.png
